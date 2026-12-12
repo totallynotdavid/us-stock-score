@@ -1,0 +1,199 @@
+{
+  "status": "experimental, not validated",
+  "as_of": "2026-12-11",
+  "universe": "demo30",
+  "price_source": "tiingo",
+  "facts_source": "edgar",
+  "horizon_days": 63,
+  "model": {
+    "train_rows": 16071,
+    "holdout_rows": 4140,
+    "holdout_auc": 0.49079784452109937,
+    "holdout_auc_per_date": 0.4962366408554368,
+    "holdout_auc_per_date_low": 0.43759523935938405,
+    "holdout_auc_per_date_high": 0.5529609945043672
+  },
+  "rows": [
+    {
+      "ticker": "ADBE",
+      "rank": 1,
+      "score": 10,
+      "prob": 0.7022404955240421
+    },
+    {
+      "ticker": "PEP",
+      "rank": 2,
+      "score": 10,
+      "prob": 0.6844642080605231
+    },
+    {
+      "ticker": "CRM",
+      "rank": 3,
+      "score": 10,
+      "prob": 0.6606348843593751
+    },
+    {
+      "ticker": "UNH",
+      "rank": 4,
+      "score": 9,
+      "prob": 0.6558976100882259
+    },
+    {
+      "ticker": "META",
+      "rank": 5,
+      "score": 9,
+      "prob": 0.622785158735455
+    },
+    {
+      "ticker": "CVX",
+      "rank": 6,
+      "score": 9,
+      "prob": 0.5938100193590835
+    },
+    {
+      "ticker": "MA",
+      "rank": 7,
+      "score": 8,
+      "prob": 0.5931164376474537
+    },
+    {
+      "ticker": "NKE",
+      "rank": 8,
+      "score": 8,
+      "prob": 0.5882217849115615
+    },
+    {
+      "ticker": "MCD",
+      "rank": 9,
+      "score": 8,
+      "prob": 0.5726300671121967
+    },
+    {
+      "ticker": "V",
+      "rank": 10,
+      "score": 7,
+      "prob": 0.5662056850876909
+    },
+    {
+      "ticker": "CSCO",
+      "rank": 11,
+      "score": 7,
+      "prob": 0.5467298563634543
+    },
+    {
+      "ticker": "MRK",
+      "rank": 12,
+      "score": 7,
+      "prob": 0.546410257085195
+    },
+    {
+      "ticker": "AAPL",
+      "rank": 13,
+      "score": 6,
+      "prob": 0.5430740163428481
+    },
+    {
+      "ticker": "MSFT",
+      "rank": 14,
+      "score": 6,
+      "prob": 0.5366258299089298
+    },
+    {
+      "ticker": "WMT",
+      "rank": 15,
+      "score": 6,
+      "prob": 0.535049834840428
+    },
+    {
+      "ticker": "HD",
+      "rank": 16,
+      "score": 5,
+      "prob": 0.5207243724649794
+    },
+    {
+      "ticker": "BAC",
+      "rank": 17,
+      "score": 5,
+      "prob": 0.5206220680802497
+    },
+    {
+      "ticker": "GOOGL",
+      "rank": 18,
+      "score": 5,
+      "prob": 0.5161907544574952
+    },
+    {
+      "ticker": "NVDA",
+      "rank": 19,
+      "score": 4,
+      "prob": 0.5128574039255807
+    },
+    {
+      "ticker": "TMO",
+      "rank": 20,
+      "score": 4,
+      "prob": 0.5126213808953748
+    },
+    {
+      "ticker": "LLY",
+      "rank": 21,
+      "score": 4,
+      "prob": 0.499679226680399
+    },
+    {
+      "ticker": "PG",
+      "rank": 22,
+      "score": 3,
+      "prob": 0.49734071742381836
+    },
+    {
+      "ticker": "DIS",
+      "rank": 23,
+      "score": 3,
+      "prob": 0.4898180409658593
+    },
+    {
+      "ticker": "COST",
+      "rank": 24,
+      "score": 3,
+      "prob": 0.45157059596240223
+    },
+    {
+      "ticker": "AMZN",
+      "rank": 25,
+      "score": 2,
+      "prob": 0.4442903384783972
+    },
+    {
+      "ticker": "XOM",
+      "rank": 26,
+      "score": 2,
+      "prob": 0.4436288012265383
+    },
+    {
+      "ticker": "JNJ",
+      "rank": 27,
+      "score": 2,
+      "prob": 0.42453944762374807
+    },
+    {
+      "ticker": "KO",
+      "rank": 28,
+      "score": 1,
+      "prob": 0.4048736532335354
+    },
+    {
+      "ticker": "JPM",
+      "rank": 29,
+      "score": 1,
+      "prob": 0.3998014805195466
+    },
+    {
+      "ticker": "ABBV",
+      "rank": 30,
+      "score": 1,
+      "prob": 0.37215895215280637
+    }
+  ],
+  "left_out": []
+}
